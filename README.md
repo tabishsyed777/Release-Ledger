@@ -19,3 +19,44 @@ Open `index.html` in a current browser. There is no build step, server, account,
 The record is stored in this browser's `localStorage` until you clear it. Export the JSON file to share or preserve a release review. The sample evidence is synthetic and labeled `SAMPLE`. Evidence fields are not checked, and marking the record ready does not run tests or deploy software; it records a human decision for the release review.
 
 Released under the MIT License.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Release-Ledger"]
+    root --> n0["app.js: JavaScript module"]
+    root --> n1["index.html: Web application entry page"]
+    root --> n2["style.css: Stylesheet"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Release-Ledger` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 6 |
+| **Primary Languages** | HTML (1), CSS (1), JavaScript (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `app.js` | File | 1 | JavaScript module |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `style.css` | File | 1 | Stylesheet |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
